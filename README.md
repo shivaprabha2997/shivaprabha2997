@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi there, I'm Shiva! 👋
 
-<!--
-**shivaprabha2997/shivaprabha2997** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 Senior DevOps & Cloud Engineer
+I specialize in automating complex cloud infrastructures and building robust CI/CD pipelines to accelerate software delivery.
 
-Here are some ideas to get you started:
+### 🛠️ Core Expertise
+- **Cloud**: AWS (EKS, VPC, ALB, S3, IAM), Azure, GCP
+- **Infrastructure as Code**: Terraform, Ansible, CloudFormation
+- **Containerization**: Docker, Kubernetes, Helm
+- **CI/CD**: Jenkins, GitHub Actions, GitLab CI
+- **Observability**: Prometheus, Grafana, CloudWatch
+- **Security**: SonarQube, Trivy, DevSecOps best practices
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🌟 Featured Project: [AWS Infrastructure Automation & Kubernetes](https://github.com/shivaprabha2997/TES-Portfolio)
+Design and implementation of a complete AWS cloud infrastructure using Terraform as IaC and deploying applications into EKS with a full DevSecOps pipeline.
+- **Tools**: Terraform, Kubernetes, Helm, Jenkins, SonarQube, Nexus
+- **Key Outcome**: Reduced provisioning time by 95% and achieved 99.9% uptime.
+
+---
+
+### 📊 GitHub Stats
+![Shiva's GitHub stats](https://github-readme-stats.vercel.app/api?username=shivaprabha2997&show_icons=true&theme=tokyonight)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=shivaprabha2997&layout=compact&theme=tokyonight)
+
+---
+
+### 📫 Connect with me:
+- **LinkedIn**: [Your LinkedIn Profile]
+- **Email**: sivaprabha997@gmail.com
+
+---
+*“Automating the world, one commit at a time.”*
